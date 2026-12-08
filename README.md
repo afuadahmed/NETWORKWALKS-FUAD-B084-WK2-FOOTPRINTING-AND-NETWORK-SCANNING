@@ -51,6 +51,6 @@ Evidence collection, DNS and HTTP observations, virtual network discovery, respo
 
 ## Zenmap Network Scanning Practice Lab
 
-Successfully completed the official Networkwalks Zenmap Network Scanning Practice Lab on 8 December 2026, achieving a score of **100%**.
+Successfully completed the official Networkwalks Zenmap Network Scanning Practice Lab on 8 December 2026, achieving a score of **100%**
 
 ![Zenmap Practice Lab Result](PM5/screenshots/PM5-06-practice-lab-result.png)
