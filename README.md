@@ -48,3 +48,9 @@ DNSRecon initially displayed results but the text file was empty. Combining stan
 
 ## Learning outcomes
 Evidence collection, DNS and HTTP observations, virtual network discovery, responsible reporting, and troubleshooting. Observations are not confirmed vulnerabilities.
+
+## Zenmap Network Scanning Practice Lab
+
+Successfully completed the official Networkwalks Zenmap Network Scanning Practice Lab on 8 December 2026, achieving a score of **100%**.
+
+![Zenmap Practice Lab Result](PM5/screenshots/PM5-06-practice-lab-result.png)
